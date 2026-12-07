@@ -5,8 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9f66c9d6-5d10-4da8-a065-6c1ce0e15e2f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/routes.test.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/message_sorter.js" beforeDir="false" afterPath="$PROJECT_DIR$/services/message_sorter.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Public/feedback-style.css" beforeDir="false" afterPath="$PROJECT_DIR$/public/feedback-style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Public/stylesheets/feedback-style.css" beforeDir="false" afterPath="$PROJECT_DIR$/public/stylesheets/feedback-style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/feedback.sqlite" beforeDir="false" afterPath="$PROJECT_DIR$/feedback.sqlite" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/feedback.js" beforeDir="false" afterPath="$PROJECT_DIR$/models/feedback.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/models/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/routes/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/routes/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/server.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/views/student_feedback_form.hbs" beforeDir="false" afterPath="$PROJECT_DIR$/views/student_feedback_form.hbs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,7 +41,7 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Biticha111/Week_9.git&quot;,
+    &quot;url&quot;: &quot;https://github.com/Biticha111/lab-11.git&quot;,
     &quot;accountId&quot;: &quot;800827fd-7cbc-4925-a006-9ebf4b2fb1bb&quot;
   }
 }</component>
@@ -39,61 +51,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000042326716312" />
-      <entry key="MS500" value="1.0852099970884905" />
-      <entry key="S2" value="1.928967812275198" />
-      <entry key="S5" value="4.275952995057056" />
-      <entry key="S10" value="9.380065675842218" />
-      <entry key="S30" value="28.096911269873196" />
-      <entry key="S60" value="44.111574618619805" />
-      <entry key="M2" value="65.64759135933602" />
-      <entry key="M5" value="112.56481596147808" />
-      <entry key="M10" value="163.98989093083955" />
-      <entry key="M15" value="200.4513406513057" />
-      <entry key="M30" value="268.7027969469616" />
-      <entry key="H1" value="361.88905974847444" />
-      <entry key="H2" value="503.8772485975887" />
-      <entry key="H4" value="680.974805150891" />
-      <entry key="D1" value="1290.4127179218458" />
-      <entry key="W1" value="1614.7800097503177" />
+      <entry key="MS100" value="1.1410594655920054" />
+      <entry key="MS500" value="2.3909251011708115" />
+      <entry key="S2" value="4.848306841223965" />
+      <entry key="S5" value="6.701359345120256" />
+      <entry key="S10" value="7.694256762590567" />
+      <entry key="S30" value="8.523129657750086" />
+      <entry key="S60" value="8.755855601723805" />
+      <entry key="M2" value="8.876459140181627" />
+      <entry key="M5" value="8.950225731632061" />
+      <entry key="M10" value="8.975052751397692" />
+      <entry key="M15" value="8.983355107836996" />
+      <entry key="M30" value="8.991670848764514" />
+      <entry key="H1" value="8.99583374647794" />
+      <entry key="H2" value="8.997921560527418" />
+      <entry key="H4" value="9.050115174866077" />
+      <entry key="D1" value="264.95499159819263" />
+      <entry key="W1" value="1938.338326749442" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.2656249E-315" />
-      <entry key="S5" value="1.0988088765846031E-126" />
-      <entry key="S10" value="1.0488665834545223E-63" />
-      <entry key="S30" value="1.1014108673867228E-21" />
-      <entry key="S60" value="4.133758690263911E-11" />
-      <entry key="M2" value="9.317310712548071E-6" />
-      <entry key="M5" value="0.020829862445946874" />
-      <entry key="M10" value="0.32762401929407414" />
-      <entry key="M15" value="0.8499507980074709" />
-      <entry key="M30" value="2.3853445302119205" />
-      <entry key="H1" value="5.087126766140237" />
-      <entry key="H2" value="9.169818270451582" />
-      <entry key="H4" value="13.798519975813477" />
-      <entry key="D1" value="29.120976924809977" />
-      <entry key="W1" value="37.24705682846617" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="9.85143577386582E-187" />
+      <entry key="M10" value="1.221053653349744E-93" />
+      <entry key="M15" value="1.4891759554050524E-62" />
+      <entry key="M30" value="2.234570354066453E-31" />
+      <entry key="H1" value="1.146345511195548E-15" />
+      <entry key="H2" value="9.835573630983076E-8" />
+      <entry key="H4" value="9.744819086554683E-4" />
+      <entry key="D1" value="4.755009452539708" />
+      <entry key="W1" value="37.2772125038861" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.007651736716895472" />
-      <entry key="MS500" value="0.4055257145816448" />
-      <entry key="S2" value="1.5326570911307171" />
-      <entry key="S5" value="4.027635133014346" />
-      <entry key="S10" value="9.226657281266842" />
-      <entry key="S30" value="28.01658863842738" />
-      <entry key="S60" value="44.0148027373928" />
-      <entry key="M2" value="65.53542950326889" />
-      <entry key="M5" value="112.49707527503104" />
-      <entry key="M10" value="164.25436669212795" />
-      <entry key="M15" value="201.24876955819002" />
-      <entry key="M30" value="271.04986225033105" />
-      <entry key="H1" value="366.9475585604686" />
-      <entry key="H2" value="513.0245129611819" />
-      <entry key="H4" value="694.7558953045151" />
-      <entry key="D1" value="1319.5260967784727" />
-      <entry key="W1" value="1652.0255930598742" />
+      <entry key="MS100" value="0.9838813445530031" />
+      <entry key="MS500" value="2.3388122601481407" />
+      <entry key="S2" value="4.784099595948968" />
+      <entry key="S5" value="6.6583626599834105" />
+      <entry key="S10" value="7.668456913383842" />
+      <entry key="S30" value="8.513389905895128" />
+      <entry key="S60" value="8.750830005519434" />
+      <entry key="M2" value="8.873906343984107" />
+      <entry key="M5" value="8.949194873560117" />
+      <entry key="M10" value="8.974535687282973" />
+      <entry key="M15" value="8.983010034196159" />
+      <entry key="M30" value="8.991498129608042" />
+      <entry key="H1" value="8.995747341274294" />
+      <entry key="H2" value="8.997878444387434" />
+      <entry key="H4" value="9.051065678882631" />
+      <entry key="D1" value="269.70842899490503" />
+      <entry key="W1" value="1975.6138940706294" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -119,8 +131,10 @@
     &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.import&quot;,
@@ -144,10 +158,25 @@
       <updated>1794709531493</updated>
       <workItem from="1794709532310" duration="48151000" />
       <workItem from="1794875398753" duration="2965000" />
+      <workItem from="1795122866216" duration="1972000" />
+      <workItem from="1795399573451" duration="937000" />
+      <workItem from="1796237125349" duration="22141000" />
+      <workItem from="1796336706944" duration="20615000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

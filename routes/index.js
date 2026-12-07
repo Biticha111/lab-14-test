@@ -34,7 +34,7 @@ router.post('/submit_feedback', function (req, res, next) {
                     {departments: departments}, // what to change
                     {where: { id: newFeedback._id }},  // which rows to change - only the row that matches the id
                 )
-            })
+            }).catch( err => {return next(err)} )
         })
         .catch(function (err) {
             res.locals.message = 'Error saving feedback. Please try again.'

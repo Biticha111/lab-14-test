@@ -20,7 +20,10 @@ module.exports = (sequelizeDatabase) => {
             },
             comments: {
                 type: DataTypes.STRING,
-                allowNUll: false
+                allowNUll: false,
+                validate: {
+                    notEmpty: true // no empty strings
+                }
             },
             isCurrentStudent: {
                 type: DataTypes.BOOLEAN,
