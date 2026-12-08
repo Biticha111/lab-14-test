@@ -29,6 +29,10 @@ describe('Home page request', () => {
         expect(response.text).toContain('Belay')
     })
 })
+    it('displays a message Azure', async () => {
+        const response = await request(app).get('/')
+        expect(response.text).toContain('Azure')
+    })
 
 // Test suites - related test for the same features
 describe('Post feedback form', () => {
