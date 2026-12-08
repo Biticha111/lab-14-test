@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9f66c9d6-5d10-4da8-a065-6c1ce0e15e2f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.azure/config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.github/workflows/azure-webapps-node.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/views/index.hbs" beforeDir="false" afterPath="$PROJECT_DIR$/views/index.hbs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,23 +38,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000168033585402" />
-      <entry key="S2" value="1.099338494595968" />
-      <entry key="S5" value="1.597184006192437" />
-      <entry key="S10" value="2.0914449197769254" />
-      <entry key="S30" value="2.6339079104071894" />
-      <entry key="S60" value="2.807644322749483" />
-      <entry key="M2" value="2.9013764485259963" />
-      <entry key="M5" value="2.977289734308415" />
-      <entry key="M10" value="3.3342857830324655" />
-      <entry key="M15" value="3.9739120537862718" />
-      <entry key="M30" value="5.781039718703897" />
-      <entry key="H1" value="7.708906130264391" />
-      <entry key="H2" value="9.294679221540353" />
-      <entry key="H4" value="14.791332000144893" />
-      <entry key="D1" value="236.94198784749307" />
-      <entry key="W1" value="1921.6614349222887" />
+      <entry key="MS100" value="1.0954875856834612" />
+      <entry key="MS500" value="2.3527507049242358" />
+      <entry key="S2" value="4.730861863154522" />
+      <entry key="S5" value="6.3017790292333284" />
+      <entry key="S10" value="7.065205047660034" />
+      <entry key="S30" value="8.149174619034834" />
+      <entry key="S60" value="10.779659355138033" />
+      <entry key="M2" value="16.137058222931564" />
+      <entry key="M5" value="30.672703878804935" />
+      <entry key="M10" value="47.62014115637065" />
+      <entry key="M15" value="57.476279736683594" />
+      <entry key="M30" value="71.62158613428082" />
+      <entry key="H1" value="81.55232639981001" />
+      <entry key="H2" value="87.85229393685177" />
+      <entry key="H4" value="95.72236794752337" />
+      <entry key="D1" value="318.3984813096033" />
+      <entry key="W1" value="2003.0962563930066" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -67,34 +65,34 @@
       <entry key="S30" value="0.0" />
       <entry key="S60" value="0.0" />
       <entry key="M2" value="0.0" />
-      <entry key="M5" value="7.339637133596206E-258" />
-      <entry key="M10" value="3.332899950012467E-129" />
-      <entry key="M15" value="2.908513172395653E-86" />
-      <entry key="M30" value="3.122888961086196E-43" />
-      <entry key="H1" value="1.3551793946426805E-21" />
-      <entry key="H2" value="1.0694003487636862E-10" />
-      <entry key="H4" value="3.213246880130323E-5" />
-      <entry key="D1" value="2.6926491584042096" />
-      <entry key="W1" value="34.36859435574075" />
+      <entry key="M5" value="5.264525484850551E-259" />
+      <entry key="M10" value="8.926158585006474E-130" />
+      <entry key="M15" value="1.2084608428235798E-86" />
+      <entry key="M30" value="2.0129700643802606E-43" />
+      <entry key="H1" value="1.0880207463711714E-21" />
+      <entry key="H2" value="9.582095939588824E-11" />
+      <entry key="H4" value="3.0416146497007764E-5" />
+      <entry key="D1" value="2.6681267255823413" />
+      <entry key="W1" value="34.323704430722586" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9794202975869268" />
-      <entry key="MS500" value="0.9958664298364062" />
-      <entry key="S2" value="1.0980758399370827" />
-      <entry key="S5" value="1.596205873206354" />
-      <entry key="S10" value="2.0907152984995214" />
-      <entry key="S30" value="2.6335756501483867" />
-      <entry key="S60" value="2.8074638495851163" />
-      <entry key="M2" value="2.901282335892812" />
-      <entry key="M5" value="2.977250779716757" />
-      <entry key="M10" value="3.3342627369765645" />
-      <entry key="M15" value="3.9738923305070064" />
-      <entry key="M30" value="5.781023627811722" />
-      <entry key="H1" value="7.708894737009526" />
-      <entry key="H2" value="9.294671874406728" />
-      <entry key="H4" value="14.791354110368134" />
-      <entry key="D1" value="239.63373092020117" />
-      <entry key="W1" value="1956.0285088436658" />
+      <entry key="MS100" value="1.0728705756244616" />
+      <entry key="MS500" value="2.342297878829712" />
+      <entry key="S2" value="4.724689797762558" />
+      <entry key="S5" value="6.298201461063113" />
+      <entry key="S10" value="7.063130046228675" />
+      <entry key="S30" value="8.147402706731178" />
+      <entry key="S60" value="10.775275527939705" />
+      <entry key="M2" value="16.130667069825794" />
+      <entry key="M5" value="30.667504677997968" />
+      <entry key="M10" value="47.61676593570817" />
+      <entry key="M15" value="57.4738099728251" />
+      <entry key="M30" value="71.62022227888042" />
+      <entry key="H1" value="81.55160652594114" />
+      <entry key="H2" value="87.8519230266653" />
+      <entry key="H4" value="95.72220441013134" />
+      <entry key="D1" value="321.06567913158517" />
+      <entry key="W1" value="2037.4184379286717" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -150,7 +148,7 @@
       <workItem from="1795122866216" duration="1972000" />
       <workItem from="1795399573451" duration="937000" />
       <workItem from="1796237125349" duration="22141000" />
-      <workItem from="1796336706944" duration="25920000" />
+      <workItem from="1796336706944" duration="26933000" />
     </task>
     <servers />
   </component>
